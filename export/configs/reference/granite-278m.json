@@ -1,0 +1,15 @@
+{
+  "model_name": "ibm-granite/granite-embedding-278m-multilingual",
+  "revision": "a9cb5338491faf32b73dd17b714a31821c021bbf",
+  "model_version": "granite-278m-a9cb5338",
+  "chunking_version": "c1",
+  "embedding_dim": 768,
+  "passage_prefix": "",
+  "query_prefix": "",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "granite"
+}

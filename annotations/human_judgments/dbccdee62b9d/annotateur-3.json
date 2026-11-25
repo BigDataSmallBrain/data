@@ -1,0 +1,21 @@
+{
+ "sheet_id": "dbccdee62b9d",
+ "set_id": "dbccdee62b9d",
+ "annotator": "annotateur-3",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-25T13:25:30+00:00",
+ "judgments": [
+  {
+   "unit": "m47",
+   "repo": "sprinkle-tool/sprinkle",
+   "label": "relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "fbelavenuto/arpl",
+   "label": "not_relevant"
+  }
+ ]
+}

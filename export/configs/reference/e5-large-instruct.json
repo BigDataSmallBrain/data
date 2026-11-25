@@ -1,0 +1,15 @@
+{
+  "model_name": "intfloat/multilingual-e5-large-instruct",
+  "revision": "274baa43b0e13e37fafa6428dbc7938e62e5c439",
+  "model_version": "e5-large-instruct-274baa43",
+  "chunking_version": "c1",
+  "embedding_dim": 1024,
+  "passage_prefix": "",
+  "query_prefix": "Instruct: Given a search query about software repositories, retrieve relevant README passages\nQuery: ",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "e5large"
+}

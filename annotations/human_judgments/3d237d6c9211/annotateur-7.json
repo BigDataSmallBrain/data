@@ -1,0 +1,111 @@
+{
+ "sheet_id": "3d237d6c9211",
+ "set_id": "3d237d6c9211",
+ "annotator": "annotateur-7",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-22T21:52:29.745046+00:00",
+ "judgments": [
+  {
+   "unit": "p07",
+   "repo": "nytimes/gizmo",
+   "label": "partial"
+  },
+  {
+   "unit": "p07",
+   "repo": "eliasgranderubio/dagda",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "cheatsnake/backend-cheats",
+   "label": "partial"
+  },
+  {
+   "unit": "p07",
+   "repo": "linuxserver/docker-sonarr",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "vilaca/awesome-k8s-tools",
+   "label": "partial"
+  },
+  {
+   "unit": "p07",
+   "repo": "Quenary/tugtainer",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "dockpeek/dockpeek",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "opencontainers/runc",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "weaveworks/scope",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "adbar/trafilatura",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "mostafa-wahied/portracker",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "amir20/dtop",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "0xfurai/peekaping",
+   "label": "unsure"
+  },
+  {
+   "unit": "p07",
+   "repo": "techjacker/repo-security-scanner",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "bcicen/ctop",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "YSGStudyHards/Awesome-Tools",
+   "label": "unsure"
+  },
+  {
+   "unit": "p07",
+   "repo": "badtuxx/giropops-monitoring",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "netdata/netdata",
+   "label": "partial"
+  },
+  {
+   "unit": "p07",
+   "repo": "moscajs/aedes",
+   "label": "partial"
+  },
+  {
+   "unit": "p07",
+   "repo": "jesseduffield/lazydocker",
+   "label": "relevant"
+  }
+ ]
+}

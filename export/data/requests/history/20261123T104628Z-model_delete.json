@@ -1,0 +1,13 @@
+{
+  "id": "20261123T104628Z-model_delete",
+  "type": "model_delete",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-23T10:46:28.118676+00:00",
+  "version": 1,
+  "model": {
+    "tag": "minilm6",
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "key": "minilm-l6"
+  }
+}

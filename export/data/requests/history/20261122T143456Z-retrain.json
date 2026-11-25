@@ -1,0 +1,34 @@
+{
+  "id": "20261122T143456Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-22T14:34:56.260352+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": {
+    "file": "requests/datasets/ft_20261122T143456Z-retrain.jsonl",
+    "sha256": "f9e0a3e1341093413b6739a5cbb0a91043d0615bb2717913394b7e248c77953b",
+    "n_pairs": 100,
+    "original_name": "fine_tuning_test.jsonl"
+  },
+  "models": [
+    {
+      "name": "intfloat/multilingual-e5-small",
+      "default_tag": "e5small",
+      "base_model_version": "e5-small-614241f6",
+      "embedding_dim": 384,
+      "mode": "finetune",
+      "action": "test",
+      "run_tag": "e5TestFT",
+      "base_saved_model": null,
+      "overrides": {},
+      "training": {
+        "epochs": 2,
+        "train_batch_size": 16,
+        "learning_rate": 2e-05,
+        "warmup_ratio": 0.1
+      }
+    }
+  ]
+}

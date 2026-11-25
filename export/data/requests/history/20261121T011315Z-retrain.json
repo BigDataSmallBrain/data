@@ -1,0 +1,29 @@
+{
+  "id": "20261121T011315Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-21T01:13:15.240520+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": null,
+  "models": [
+    {
+      "name": "Alibaba-NLP/gte-multilingual-base",
+      "default_tag": "gte",
+      "base_model_version": "gte-multilingual-9bbca17d",
+      "embedding_dim": 768,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": "testrerun",
+      "base_saved_model": null,
+      "overrides": {
+        "max_tokens": {
+          "from": 512,
+          "to": 256
+        }
+      },
+      "training": null
+    }
+  ]
+}

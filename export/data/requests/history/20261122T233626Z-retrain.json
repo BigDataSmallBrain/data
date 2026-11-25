@@ -1,0 +1,33 @@
+{
+  "id": "20261122T233626Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-22T23:36:26.459572+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": null,
+  "models": [
+    {
+      "name": "intfloat/multilingual-e5-small",
+      "default_tag": "e5small",
+      "base_model_version": "e5-small-614241f6",
+      "embedding_dim": 384,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {
+        "dtype": {
+          "from": "float16",
+          "to": "float32"
+        },
+        "batch_size": {
+          "from": 256,
+          "to": 512
+        }
+      },
+      "training": null
+    }
+  ]
+}

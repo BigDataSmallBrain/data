@@ -1,0 +1,36 @@
+{
+ "sheet_id": "dbccdee62b9d",
+ "set_id": "dbccdee62b9d",
+ "annotator": "annotateur-8",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-25T13:25:30+00:00",
+ "judgments": [
+  {
+   "unit": "m133",
+   "repo": "LeCoupa/vuedarkmode",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "lukaszflorczak/vue-agile",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "creativetimofficial/vuetify-material-dashboard",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "MopTym/vue-waterfall",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "ClickerMonkey/dayspan-vuetify",
+   "label": "partial"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "sheet_id": "dbccdee62b9d",
+ "set_id": "dbccdee62b9d",
+ "annotator": "annotateur-9",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-25T14:37:18.022884+00:00",
+ "judgments": [
+  {
+   "unit": "m109",
+   "repo": "iamcco/markdown-preview.nvim",
+   "label": "relevant"
+  },
+  {
+   "unit": "m109",
+   "repo": "joelbqz/writer-computer",
+   "label": "partial"
+  },
+  {
+   "unit": "m109",
+   "repo": "xykong/flux-markdown",
+   "label": "relevant"
+  },
+  {
+   "unit": "m33",
+   "repo": "Hedgehog-Computing/hedgehog-lab",
+   "label": "partial"
+  },
+  {
+   "unit": "m33",
+   "repo": "PaddlePaddle/VisualDL",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m33",
+   "repo": "uwdata/visualization-curriculum",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m33",
+   "repo": "yuankunzhang/charming",
+   "label": "partial"
+  },
+  {
+   "unit": "m136",
+   "repo": "tinode/chat",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m136",
+   "repo": "bbottema/simple-java-mail",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m136",
+   "repo": "lettre/lettre",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m136",
+   "repo": "vladimiry/ElectronMail",
+   "label": "relevant"
+  },
+  {
+   "unit": "m136",
+   "repo": "jstedfast/MailKit",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m136",
+   "repo": "ramboxapp/community-edition",
+   "label": "partial"
+  }
+ ]
+}

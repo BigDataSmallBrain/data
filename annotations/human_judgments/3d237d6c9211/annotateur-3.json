@@ -1,0 +1,111 @@
+{
+ "sheet_id": "3d237d6c9211",
+ "set_id": "3d237d6c9211",
+ "annotator": "annotateur-3",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-22T13:38:49+00:00",
+ "judgments": [
+  {
+   "unit": "m47",
+   "repo": "Botspot/pi-apps",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "sprinkle-tool/sprinkle",
+   "label": "relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "bregman-arie/sre-checklist",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "firebase/firebase-tools",
+   "label": "partial"
+  },
+  {
+   "unit": "m47",
+   "repo": "JonathanSalwan/Triton",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "themepark-dev/theme.park",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "rancher/rio",
+   "label": "partial"
+  },
+  {
+   "unit": "m47",
+   "repo": "scrollmapper/bible_databases",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "inertiajs/inertia",
+   "label": "partial"
+  },
+  {
+   "unit": "m47",
+   "repo": "ajnart/homarr",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "CodingChallengesFYI/SharedSolutions",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "zuoyebang/bitalostored",
+   "label": "partial"
+  },
+  {
+   "unit": "m47",
+   "repo": "romashamin/Size-Marks-PS",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "luolongfei/freenom",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "astralapp/astral",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "fbelavenuto/arpl",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "zhenorzz/goploy",
+   "label": "relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "ehazlett/stellar",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "devnen/Chatterbox-TTS-Server",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m47",
+   "repo": "LINCnil/Guide-RGPD-du-developpeur",
+   "label": "not_relevant"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "model_name": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "model_version": "qwen3-embedding-97b0c614",
+  "chunking_version": "c1",
+  "embedding_dim": 1024,
+  "passage_prefix": "",
+  "query_prefix": "Instruct: Given a search query about software repositories, retrieve relevant README passages\nQuery:",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 128,
+  "default_tag": "qwen3"
+}

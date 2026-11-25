@@ -1,0 +1,15 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "model_version": "bge-m3-5617a9f6",
+  "chunking_version": "c1",
+  "embedding_dim": 1024,
+  "passage_prefix": "",
+  "query_prefix": "",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "bgem3"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "20261123T102514Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-23T10:25:14.519261+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": null,
+  "models": [
+    {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "default_tag": "minilm6",
+      "base_model_version": "minilm-l6-1110a243",
+      "embedding_dim": 384,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {
+        "dtype": {
+          "from": "float16",
+          "to": "float32"
+        }
+      },
+      "training": null
+    }
+  ]
+}

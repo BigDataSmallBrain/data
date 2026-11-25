@@ -1,0 +1,55 @@
+{
+  "id": "20261123T001050Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-23T00:10:50.173640+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": {
+    "file": "requests/datasets/ft_20261123T001050Z-retrain.jsonl",
+    "sha256": "f9e0a3e1341093413b6739a5cbb0a91043d0615bb2717913394b7e248c77953b",
+    "n_pairs": 100,
+    "original_name": "fine_tuning_test.jsonl"
+  },
+  "models": [
+    {
+      "name": "ibm-granite/granite-embedding-278m-multilingual",
+      "default_tag": "granite",
+      "base_model_version": "granite-278m-a9cb5338",
+      "embedding_dim": 768,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": "granitetest1",
+      "base_saved_model": null,
+      "overrides": {
+        "max_tokens": {
+          "from": 512,
+          "to": 256
+        },
+        "dtype": {
+          "from": "float16",
+          "to": "float32"
+        }
+      },
+      "training": null
+    },
+    {
+      "name": "intfloat/multilingual-e5-small",
+      "default_tag": "e5small",
+      "base_model_version": "e5-small-614241f6",
+      "embedding_dim": 384,
+      "mode": "finetune",
+      "action": "test",
+      "run_tag": "e5TestFT4",
+      "base_saved_model": null,
+      "overrides": {},
+      "training": {
+        "epochs": 2,
+        "train_batch_size": 16,
+        "learning_rate": 2e-05,
+        "warmup_ratio": 0.1
+      }
+    }
+  ]
+}

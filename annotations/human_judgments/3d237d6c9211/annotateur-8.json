@@ -1,0 +1,111 @@
+{
+ "sheet_id": "3d237d6c9211",
+ "set_id": "3d237d6c9211",
+ "annotator": "annotateur-8",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-22T22:34:42.916343+00:00",
+ "judgments": [
+  {
+   "unit": "m133",
+   "repo": "buefy/buefy",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "ganlvtech/down_52pojie_cn",
+   "label": "unsure"
+  },
+  {
+   "unit": "m133",
+   "repo": "LeCoupa/vuedarkmode",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "JosephusPaye/Keen-UI",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "lewkamtao/lew-ui",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "SimulatedGREG/electron-vue",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "lukaszflorczak/vue-agile",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "vuejs/vue-rx",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "juntossomosmais/frontend-guideline",
+   "label": "unsure"
+  },
+  {
+   "unit": "m133",
+   "repo": "vuestorefront/storefront-ui",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "c8r/kit",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "creativetimofficial/vuetify-material-dashboard",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "alvarotrigo/vue-fullpage.js",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "MopTym/vue-waterfall",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "euvl/vue-js-modal",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "gloriasoft/veaury",
+   "label": "partial"
+  },
+  {
+   "unit": "m133",
+   "repo": "lusaxweb/vuesax",
+   "label": "relevant"
+  },
+  {
+   "unit": "m133",
+   "repo": "DevCaress/guia-entrevistas-de-programacion",
+   "label": "unsure"
+  },
+  {
+   "unit": "m133",
+   "repo": "LINCnil/Guide-RGPD-du-developpeur",
+   "label": "unsure"
+  },
+  {
+   "unit": "m133",
+   "repo": "ClickerMonkey/dayspan-vuetify",
+   "label": "partial"
+  }
+ ]
+}

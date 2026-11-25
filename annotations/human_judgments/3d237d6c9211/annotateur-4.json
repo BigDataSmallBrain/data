@@ -1,0 +1,16 @@
+{
+ "sheet_id": "3d237d6c9211",
+ "set_id": "3d237d6c9211",
+ "annotator": "annotateur-4",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-22T13:38:49+00:00",
+ "judgments": [
+  {
+   "unit": "m103",
+   "repo": "migueldeicaza/SwiftTerm",
+   "label": "not_relevant"
+  }
+ ]
+}
