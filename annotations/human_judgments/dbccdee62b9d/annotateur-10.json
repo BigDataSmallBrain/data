@@ -1,0 +1,26 @@
+{
+ "sheet_id": "dbccdee62b9d",
+ "set_id": "dbccdee62b9d",
+ "annotator": "annotateur-10",
+ "run_id": "2026-W47",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-11-26T08:28:03.026505+00:00",
+ "judgments": [
+  {
+   "unit": "m38",
+   "repo": "box/spout",
+   "label": "relevant"
+  },
+  {
+   "unit": "m38",
+   "repo": "haris-musa/excel-mcp-server",
+   "label": "relevant"
+  },
+  {
+   "unit": "m38",
+   "repo": "natergj/excel4node",
+   "label": "relevant"
+  }
+ ]
+}

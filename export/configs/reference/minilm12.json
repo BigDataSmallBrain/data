@@ -1,0 +1,15 @@
+{
+  "model_name": "sentence-transformers/all-MiniLM-L12-v2",
+  "revision": "a50ef00143b4d5391434df20ae11632588ac25be",
+  "model_version": "minilm12-a50ef001",
+  "chunking_version": "c1",
+  "embedding_dim": 384,
+  "passage_prefix": "",
+  "query_prefix": "",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "minilm12"
+}

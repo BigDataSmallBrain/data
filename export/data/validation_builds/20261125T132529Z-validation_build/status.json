@@ -6,7 +6,7 @@
  "sheet_id": "3d237d6c9211",
  "n_units": 113,
  "n_candidates": 5872,
- "updated_at": "2026-11-25T14:45:09+00:00",
+ "updated_at": "2026-11-26T08:30:09+00:00",
  "version": "llm-2026-W47-d76d988e",
  "n_queries": 150,
  "dropped_queries": 0,
@@ -135,12 +135,13 @@
   "state": "open",
   "sheet_id": "dbccdee62b9d",
   "pairs": 492,
-  "decided": 22,
+  "decided": 25,
   "opened_at": "2026-11-25T13:25:30+00:00",
   "annotators": [
    "annotateur-9",
    "annotateur-7",
    "annotateur-8",
+   "annotateur-10",
    "annotateur-5",
    "annotateur-3"
   ]

@@ -1,0 +1,25 @@
+{
+  "id": "20261126T003447Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-26T00:34:47.363589+00:00",
+  "version": 3,
+  "output": "analysis",
+  "dataset": null,
+  "validation_set": "llm-2026-W47-d76d988e",
+  "models": [
+    {
+      "name": "sentence-transformers/all-MiniLM-L12-v2",
+      "default_tag": "minilm12",
+      "base_model_version": "minilm12-a50ef001",
+      "embedding_dim": 384,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {},
+      "training": null
+    }
+  ]
+}
