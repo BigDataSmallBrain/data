@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T09:23:14+00:00",
+  "updated_at": "2026-11-28T23:00:29+00:00",
   "judges": {
     "Qwen/Qwen2.5-7B-Instruct": {
       "label": "Qwen2.5-7B (Alibaba)",
@@ -15,10 +15,6 @@
     },
     "ibm-granite/granite-3.1-8b-instruct": {
       "label": "Granite-3.1-8B (IBM)",
-      "gpu": "rtx6000"
-    },
-    "allenai/OLMo-2-1124-7B-Instruct": {
-      "label": "OLMo-2-7B (Ai2)",
       "gpu": "rtx6000"
     },
     "tiiuae/Falcon3-7B-Instruct": {
