@@ -1,0 +1,37 @@
+{
+  "updated_at": "2026-11-28T09:23:14+00:00",
+  "judges": {
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "label": "Qwen2.5-7B (Alibaba)",
+      "gpu": "rtx6000"
+    },
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "label": "Mistral-7B v0.3 (Mistral AI)",
+      "gpu": "rtx6000"
+    },
+    "meta-llama/Llama-3.1-8B-Instruct": {
+      "label": "Llama-3.1-8B (Meta)",
+      "gpu": "rtx6000"
+    },
+    "ibm-granite/granite-3.1-8b-instruct": {
+      "label": "Granite-3.1-8B (IBM)",
+      "gpu": "rtx6000"
+    },
+    "allenai/OLMo-2-1124-7B-Instruct": {
+      "label": "OLMo-2-7B (Ai2)",
+      "gpu": "rtx6000"
+    },
+    "tiiuae/Falcon3-7B-Instruct": {
+      "label": "Falcon3-7B (TII)",
+      "gpu": "rtx6000"
+    },
+    "microsoft/phi-4": {
+      "label": "Phi-4 (Microsoft)",
+      "gpu": "rtx8000"
+    },
+    "google/gemma-2-9b-it": {
+      "label": "Gemma-2-9B (Google)",
+      "gpu": "rtx8000"
+    }
+  }
+}
