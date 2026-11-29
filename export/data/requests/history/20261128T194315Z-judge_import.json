@@ -1,0 +1,15 @@
+{
+  "id": "20261128T194315Z-judge_import",
+  "type": "judge_import",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-28T19:43:15.165609+00:00",
+  "version": 1,
+  "judge": {
+    "repo": "01-ai/Yi-1.5-9B-Chat-16K",
+    "label": "Yi-1.5-9B-Chat-16K",
+    "gpu": "rtx8000",
+    "dtype": "float16",
+    "gen_batch": 2
+  }
+}

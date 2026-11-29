@@ -1,0 +1,11 @@
+{
+  "id": "20261128T160952Z-judge_delete",
+  "type": "judge_delete",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-11-28T16:09:52.954914+00:00",
+  "version": 1,
+  "judge": {
+    "repo": "allenai/OLMo-2-1124-7B-Instruct"
+  }
+}
