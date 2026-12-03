@@ -1,0 +1,37 @@
+{
+  "id": "20261203T223120Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-03T22:31:20.285085+00:00",
+  "version": 3,
+  "output": "weights",
+  "dataset": null,
+  "validation_set": null,
+  "models": [
+    {
+      "name": "google/embeddinggemma-300m",
+      "default_tag": "gemma",
+      "base_model_version": "embeddinggemma-57c266a7",
+      "embedding_dim": 768,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {},
+      "training": null
+    },
+    {
+      "name": "Qwen/Qwen3-Embedding-0.6B",
+      "default_tag": "qwen3",
+      "base_model_version": "qwen3-embedding-97b0c614",
+      "embedding_dim": 1024,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {},
+      "training": null
+    }
+  ]
+}
