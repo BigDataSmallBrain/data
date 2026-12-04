@@ -1,0 +1,25 @@
+{
+  "id": "20261204T120244Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-04T12:02:44.737140+00:00",
+  "version": 3,
+  "output": "export",
+  "dataset": null,
+  "validation_set": null,
+  "models": [
+    {
+      "name": "BAAI/bge-m3",
+      "default_tag": "bgem3",
+      "base_model_version": "bge-m3-5617a9f6",
+      "embedding_dim": 1024,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {},
+      "training": null
+    }
+  ]
+}
