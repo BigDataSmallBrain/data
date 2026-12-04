@@ -1,0 +1,25 @@
+{
+  "id": "20261204T101027Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-04T10:10:27.513176+00:00",
+  "version": 3,
+  "output": "weights",
+  "dataset": null,
+  "validation_set": null,
+  "models": [
+    {
+      "name": "jinaai/jina-embeddings-v3",
+      "default_tag": "jinav3",
+      "base_model_version": "jina-v3-ab036b02",
+      "embedding_dim": 1024,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {},
+      "training": null
+    }
+  ]
+}
