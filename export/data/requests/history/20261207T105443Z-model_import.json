@@ -1,0 +1,16 @@
+{
+  "id": "20261207T105443Z-model_import",
+  "type": "model_import",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-07T10:54:43.654781+00:00",
+  "version": 1,
+  "model": {
+    "repo": "Octen/Octen-Embedding-8B",
+    "key": "octen-8b",
+    "tag": "octen8b",
+    "dtype": "float16",
+    "query_prefix": "",
+    "passage_prefix": ""
+  }
+}
