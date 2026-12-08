@@ -1,0 +1,16 @@
+{
+  "id": "20261208T071304Z-model_import",
+  "type": "model_import",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-08T07:13:04.638046+00:00",
+  "version": 1,
+  "model": {
+    "repo": "papr-ai/papr-embed-code-1-4b",
+    "key": "papr-code-4b",
+    "tag": "paprcode4b",
+    "dtype": "float16",
+    "query_prefix": "",
+    "passage_prefix": ""
+  }
+}

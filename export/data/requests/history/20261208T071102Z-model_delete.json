@@ -1,0 +1,13 @@
+{
+  "id": "20261208T071102Z-model_delete",
+  "type": "model_delete",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-08T07:11:02.640112+00:00",
+  "version": 1,
+  "model": {
+    "tag": "octen8b",
+    "name": "Octen/Octen-Embedding-8B",
+    "key": "octen-8b"
+  }
+}

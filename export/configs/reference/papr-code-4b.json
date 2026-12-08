@@ -1,0 +1,15 @@
+{
+  "model_name": "papr-ai/papr-embed-code-1-4b",
+  "revision": "2abaf9b8b8dbcda87259cbd274c75c40f085d8c7",
+  "model_version": "papr-code-4b-2abaf9b8",
+  "chunking_version": "c1",
+  "embedding_dim": 2560,
+  "passage_prefix": "",
+  "query_prefix": "",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "paprcode4b"
+}

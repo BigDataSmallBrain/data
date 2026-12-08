@@ -1,0 +1,47 @@
+{
+  "id": "20261208T073934Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-08T07:39:34.764211+00:00",
+  "version": 3,
+  "output": "metrics",
+  "dataset": null,
+  "validation_set": null,
+  "models": [
+    {
+      "name": "Octen/Octen-Embedding-4B",
+      "default_tag": "octen4b",
+      "base_model_version": "octen-4b-dcfdcdaf",
+      "embedding_dim": 2560,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {
+        "batch_size": {
+          "from": 256,
+          "to": 32
+        }
+      },
+      "training": null
+    },
+    {
+      "name": "papr-ai/papr-embed-code-1-4b",
+      "default_tag": "paprcode4b",
+      "base_model_version": "papr-code-4b-2abaf9b8",
+      "embedding_dim": 2560,
+      "mode": "inference",
+      "action": "test",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {
+        "batch_size": {
+          "from": 256,
+          "to": 32
+        }
+      },
+      "training": null
+    }
+  ]
+}

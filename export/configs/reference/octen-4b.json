@@ -1,0 +1,15 @@
+{
+  "model_name": "Octen/Octen-Embedding-4B",
+  "revision": "dcfdcdaf02e2f4fc26a22ee36936b2afcad8b208",
+  "model_version": "octen-4b-dcfdcdaf",
+  "chunking_version": "c1",
+  "embedding_dim": 2560,
+  "passage_prefix": "",
+  "query_prefix": "",
+  "normalize": true,
+  "max_tokens": 512,
+  "trust_remote_code": false,
+  "dtype": "float16",
+  "batch_size": 256,
+  "default_tag": "octen4b"
+}
