@@ -1,0 +1,152 @@
+{
+  "format": 1,
+  "maps": [
+    {
+      "id": "2026-W49-bgem3__20261209T105423Z",
+      "run_id": "2026-W49-bgem3",
+      "week": "2026-W49",
+      "model_name": "BAAI/bge-m3",
+      "created_at": "2026-12-09T10:54:23+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 44,
+      "noise": 14709,
+      "min_cluster_size": 190,
+      "tag": null,
+      "quality": {
+        "noise_share": 0.387,
+        "topic_share": 0.413,
+        "silhouette": 0.439,
+        "origin_gap": null
+      },
+      "settings": {
+        "cluster_neighbors": 15,
+        "cluster_selection": "eom",
+        "header_weight": 0.5
+      }
+    },
+    {
+      "id": "2026-W49-e5base__20261209T082859Z",
+      "run_id": "2026-W49-e5base",
+      "week": "2026-W49",
+      "model_name": "intfloat/multilingual-e5-base",
+      "created_at": "2026-12-09T08:28:59+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 2,
+      "noise": 0,
+      "min_cluster_size": 190,
+      "tag": null,
+      "quality": null,
+      "settings": null
+    },
+    {
+      "id": "2026-W49-gemma__20261209T101152Z",
+      "run_id": "2026-W49-gemma",
+      "week": "2026-W49",
+      "model_name": "google/embeddinggemma-300m",
+      "created_at": "2026-12-09T10:11:52+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 60,
+      "noise": 16383,
+      "min_cluster_size": 126,
+      "tag": null,
+      "quality": null,
+      "settings": null
+    },
+    {
+      "id": "2026-W49-gemma__20261209T114056Z",
+      "run_id": "2026-W49-gemma",
+      "week": "2026-W49",
+      "model_name": "google/embeddinggemma-300m",
+      "created_at": "2026-12-09T11:40:56+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 1631,
+      "noise": 12491,
+      "min_cluster_size": 5,
+      "tag": "Test2",
+      "quality": {
+        "noise_share": 0.328,
+        "topic_share": 0.654,
+        "silhouette": 0.503,
+        "origin_gap": null
+      },
+      "settings": {
+        "cluster_neighbors": 15,
+        "cluster_selection": "eom",
+        "header_weight": 0.5
+      }
+    },
+    {
+      "id": "2026-W49-gemma__20261209T114756Z",
+      "run_id": "2026-W49-gemma",
+      "week": "2026-W49",
+      "model_name": "google/embeddinggemma-300m",
+      "created_at": "2026-12-09T11:47:56+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 255,
+      "noise": 13698,
+      "min_cluster_size": 30,
+      "tag": "test3",
+      "quality": {
+        "noise_share": 0.36,
+        "topic_share": 0.538,
+        "silhouette": 0.531,
+        "origin_gap": null
+      },
+      "settings": {
+        "cluster_neighbors": 15,
+        "cluster_selection": "eom",
+        "header_weight": 0.5
+      }
+    },
+    {
+      "id": "2026-W49-gte__20261209T101041Z",
+      "run_id": "2026-W49-gte",
+      "week": "2026-W49",
+      "model_name": "Alibaba-NLP/gte-multilingual-base",
+      "created_at": "2026-12-09T10:10:41+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 57,
+      "noise": 17932,
+      "min_cluster_size": 126,
+      "tag": null,
+      "quality": null,
+      "settings": null
+    },
+    {
+      "id": "2026-W49-jinav3__20261209T100701Z",
+      "run_id": "2026-W49-jinav3",
+      "week": "2026-W49",
+      "model_name": "jinaai/jina-embeddings-v3",
+      "created_at": "2026-12-09T10:07:01+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 67,
+      "noise": 18151,
+      "min_cluster_size": 126,
+      "tag": null,
+      "quality": null,
+      "settings": null
+    },
+    {
+      "id": "2026-W49-qwen3__20261209T100225Z",
+      "run_id": "2026-W49-qwen3",
+      "week": "2026-W49",
+      "model_name": "Qwen/Qwen3-Embedding-0.6B",
+      "created_at": "2026-12-09T10:02:25+00:00",
+      "n_repos": 38028,
+      "n_corpus": 38028,
+      "n_clusters": 65,
+      "noise": 15879,
+      "min_cluster_size": 126,
+      "tag": null,
+      "quality": null,
+      "settings": null
+    }
+  ]
+}

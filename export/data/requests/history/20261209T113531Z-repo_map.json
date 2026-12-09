@@ -1,0 +1,14 @@
+{
+  "id": "20261209T113531Z-repo_map",
+  "type": "repo_map",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-09T11:35:31.894940+00:00",
+  "version": 1,
+  "run_ids": [
+    "2026-W49-gemma"
+  ],
+  "clusters_target": null,
+  "min_cluster_size": 5,
+  "tag": "Test2"
+}
