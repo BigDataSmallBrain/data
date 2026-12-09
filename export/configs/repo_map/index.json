@@ -26,19 +26,28 @@
       }
     },
     {
-      "id": "2026-W49-e5base__20261209T082859Z",
-      "run_id": "2026-W49-e5base",
+      "id": "2026-W49-e5small__20261209T125618Z",
+      "run_id": "2026-W49-e5small",
       "week": "2026-W49",
-      "model_name": "intfloat/multilingual-e5-base",
-      "created_at": "2026-12-09T08:28:59+00:00",
+      "model_name": "intfloat/multilingual-e5-small",
+      "created_at": "2026-12-09T12:56:18+00:00",
       "n_repos": 38028,
       "n_corpus": 38028,
-      "n_clusters": 2,
-      "noise": 0,
-      "min_cluster_size": 190,
-      "tag": null,
-      "quality": null,
-      "settings": null
+      "n_clusters": 229,
+      "noise": 15829,
+      "min_cluster_size": 30,
+      "tag": "Test",
+      "quality": {
+        "noise_share": 0.416,
+        "topic_share": 0.594,
+        "silhouette": 0.55,
+        "origin_gap": null
+      },
+      "settings": {
+        "cluster_neighbors": 15,
+        "cluster_selection": "eom",
+        "header_weight": 0.5
+      }
     },
     {
       "id": "2026-W49-gemma__20261209T101152Z",
@@ -54,30 +63,6 @@
       "tag": null,
       "quality": null,
       "settings": null
-    },
-    {
-      "id": "2026-W49-gemma__20261209T114056Z",
-      "run_id": "2026-W49-gemma",
-      "week": "2026-W49",
-      "model_name": "google/embeddinggemma-300m",
-      "created_at": "2026-12-09T11:40:56+00:00",
-      "n_repos": 38028,
-      "n_corpus": 38028,
-      "n_clusters": 1631,
-      "noise": 12491,
-      "min_cluster_size": 5,
-      "tag": "Test2",
-      "quality": {
-        "noise_share": 0.328,
-        "topic_share": 0.654,
-        "silhouette": 0.503,
-        "origin_gap": null
-      },
-      "settings": {
-        "cluster_neighbors": 15,
-        "cluster_selection": "eom",
-        "header_weight": 0.5
-      }
     },
     {
       "id": "2026-W49-gemma__20261209T114756Z",
@@ -102,21 +87,6 @@
         "cluster_selection": "eom",
         "header_weight": 0.5
       }
-    },
-    {
-      "id": "2026-W49-gte__20261209T101041Z",
-      "run_id": "2026-W49-gte",
-      "week": "2026-W49",
-      "model_name": "Alibaba-NLP/gte-multilingual-base",
-      "created_at": "2026-12-09T10:10:41+00:00",
-      "n_repos": 38028,
-      "n_corpus": 38028,
-      "n_clusters": 57,
-      "noise": 17932,
-      "min_cluster_size": 126,
-      "tag": null,
-      "quality": null,
-      "settings": null
     },
     {
       "id": "2026-W49-jinav3__20261209T100701Z",
