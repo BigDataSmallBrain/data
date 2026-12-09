@@ -1,0 +1,15 @@
+{
+  "id": "20261209T082640Z-judge_import",
+  "type": "judge_import",
+  "status": "done",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-09T08:26:40.014104+00:00",
+  "version": 1,
+  "judge": {
+    "repo": "Qwen/Qwen4-35B-A3B",
+    "label": "qwen4",
+    "gpu": "rtx8000",
+    "dtype": "float16",
+    "gen_batch": 8
+  }
+}
