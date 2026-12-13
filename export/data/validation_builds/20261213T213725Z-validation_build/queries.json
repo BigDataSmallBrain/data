@@ -1,0 +1,906 @@
+{
+ "label": "manual-v2",
+ "note": "Validé le 21/11/2026. Reprend les 50 requêtes de manual-v1 (mêmes id, mêmes textes : leurs anciens jugements restent valables), puis 25 paires parallèles EN/FR, 25 requêtes EN seules et 25 FR seules.",
+ "queries": [
+  {
+   "id": "m01",
+   "lang": "en",
+   "pair": "p01",
+   "text": "how to run a large language model locally on my own computer"
+  },
+  {
+   "id": "m02",
+   "lang": "fr",
+   "pair": "p01",
+   "text": "comment faire tourner un modèle de langage en local sur mon propre ordinateur"
+  },
+  {
+   "id": "m03",
+   "lang": "en",
+   "pair": "p02",
+   "text": "self-hosted alternative to Google Drive or Dropbox"
+  },
+  {
+   "id": "m04",
+   "lang": "fr",
+   "pair": "p02",
+   "text": "alternative auto-hébergée à Google Drive ou Dropbox"
+  },
+  {
+   "id": "m05",
+   "lang": "en",
+   "pair": "p03",
+   "text": "fast terminal emulator with GPU rendering"
+  },
+  {
+   "id": "m06",
+   "lang": "fr",
+   "pair": "p03",
+   "text": "émulateur de terminal rapide avec rendu GPU"
+  },
+  {
+   "id": "m07",
+   "lang": "en",
+   "pair": "p04",
+   "text": "library for scraping websites with a headless browser"
+  },
+  {
+   "id": "m08",
+   "lang": "fr",
+   "pair": "p04",
+   "text": "bibliothèque pour extraire des données de sites web avec un navigateur sans interface"
+  },
+  {
+   "id": "m09",
+   "lang": "en",
+   "pair": "p05",
+   "text": "vector database for similarity search"
+  },
+  {
+   "id": "m10",
+   "lang": "fr",
+   "pair": "p05",
+   "text": "base de données vectorielle pour la recherche par similarité"
+  },
+  {
+   "id": "m11",
+   "lang": "en",
+   "pair": "p06",
+   "text": "static site generator that uses markdown"
+  },
+  {
+   "id": "m12",
+   "lang": "fr",
+   "pair": "p06",
+   "text": "générateur de site statique à partir de fichiers markdown"
+  },
+  {
+   "id": "m13",
+   "lang": "en",
+   "pair": "p07",
+   "text": "tool to monitor servers and docker containers"
+  },
+  {
+   "id": "m14",
+   "lang": "fr",
+   "pair": "p07",
+   "text": "outil pour surveiller des serveurs et des conteneurs docker"
+  },
+  {
+   "id": "m15",
+   "lang": "en",
+   "pair": "p08",
+   "text": "framework for building mobile apps for iOS and Android with one codebase"
+  },
+  {
+   "id": "m16",
+   "lang": "fr",
+   "pair": "p08",
+   "text": "framework pour créer des applications mobiles iOS et Android avec un seul code"
+  },
+  {
+   "id": "m17",
+   "lang": "en",
+   "pair": "p09",
+   "text": "list of resources to prepare for coding interviews"
+  },
+  {
+   "id": "m18",
+   "lang": "fr",
+   "pair": "p09",
+   "text": "ressources pour préparer des entretiens techniques en programmation"
+  },
+  {
+   "id": "m19",
+   "lang": "en",
+   "pair": "p10",
+   "text": "open source alternative to Slack for team chat"
+  },
+  {
+   "id": "m20",
+   "lang": "fr",
+   "pair": "p10",
+   "text": "alternative open source à Slack pour la messagerie d'équipe"
+  },
+  {
+   "id": "m21",
+   "lang": "en",
+   "pair": "p11",
+   "text": "reverse proxy that handles HTTPS certificates automatically"
+  },
+  {
+   "id": "m22",
+   "lang": "fr",
+   "pair": "p11",
+   "text": "reverse proxy qui gère automatiquement les certificats HTTPS"
+  },
+  {
+   "id": "m23",
+   "lang": "en",
+   "pair": "p12",
+   "text": "password manager you can host yourself"
+  },
+  {
+   "id": "m24",
+   "lang": "fr",
+   "pair": "p12",
+   "text": "gestionnaire de mots de passe que l'on peut héberger soi-même"
+  },
+  {
+   "id": "m25",
+   "lang": "en",
+   "pair": null,
+   "text": "lightweight web framework for building REST APIs in Python"
+  },
+  {
+   "id": "m26",
+   "lang": "en",
+   "pair": null,
+   "text": "object detection models implemented in PyTorch"
+  },
+  {
+   "id": "m27",
+   "lang": "en",
+   "pair": null,
+   "text": "command line tool for searching code faster than grep"
+  },
+  {
+   "id": "m28",
+   "lang": "en",
+   "pair": null,
+   "text": "real-time collaborative text editor"
+  },
+  {
+   "id": "m29",
+   "lang": "en",
+   "pair": null,
+   "text": "game engine for making 2D games"
+  },
+  {
+   "id": "m30",
+   "lang": "en",
+   "pair": null,
+   "text": "framework for building applications with LLM agents"
+  },
+  {
+   "id": "m31",
+   "lang": "en",
+   "pair": null,
+   "text": "fuzzing tools for finding security vulnerabilities"
+  },
+  {
+   "id": "m32",
+   "lang": "en",
+   "pair": null,
+   "text": "web interface for chatting with large language models"
+  },
+  {
+   "id": "m33",
+   "lang": "en",
+   "pair": null,
+   "text": "data visualization library for the browser"
+  },
+  {
+   "id": "m34",
+   "lang": "en",
+   "pair": null,
+   "text": "continuous integration server you can self-host"
+  },
+  {
+   "id": "m35",
+   "lang": "en",
+   "pair": null,
+   "text": "machine learning tutorials and notebooks for beginners"
+  },
+  {
+   "id": "m36",
+   "lang": "en",
+   "pair": null,
+   "text": "dotfiles and configuration for neovim"
+  },
+  {
+   "id": "m37",
+   "lang": "en",
+   "pair": null,
+   "text": "open source video conferencing"
+  },
+  {
+   "id": "m38",
+   "lang": "fr",
+   "pair": null,
+   "text": "bibliothèque pour lire et écrire des fichiers Excel"
+  },
+  {
+   "id": "m39",
+   "lang": "fr",
+   "pair": null,
+   "text": "cours et tutoriels pour apprendre le deep learning"
+  },
+  {
+   "id": "m40",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil en ligne de commande pour renommer des fichiers en masse"
+  },
+  {
+   "id": "m41",
+   "lang": "fr",
+   "pair": null,
+   "text": "application de prise de notes en markdown qui fonctionne hors ligne"
+  },
+  {
+   "id": "m42",
+   "lang": "fr",
+   "pair": null,
+   "text": "moteur de jeu pour créer des jeux vidéo en 3D"
+  },
+  {
+   "id": "m43",
+   "lang": "fr",
+   "pair": null,
+   "text": "projet pour apprendre à programmer en s'amusant"
+  },
+  {
+   "id": "m44",
+   "lang": "fr",
+   "pair": null,
+   "text": "outils de test d'intrusion et de cybersécurité"
+  },
+  {
+   "id": "m45",
+   "lang": "fr",
+   "pair": null,
+   "text": "tableau de bord pour visualiser des données en temps réel"
+  },
+  {
+   "id": "m46",
+   "lang": "fr",
+   "pair": null,
+   "text": "générateur d'images à partir de texte avec de l'intelligence artificielle"
+  },
+  {
+   "id": "m47",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour automatiser le déploiement d'applications sur des serveurs"
+  },
+  {
+   "id": "m48",
+   "lang": "fr",
+   "pair": null,
+   "text": "bibliothèque de composants d'interface pour React"
+  },
+  {
+   "id": "m49",
+   "lang": "fr",
+   "pair": null,
+   "text": "extension pour bloquer les publicités et les traqueurs"
+  },
+  {
+   "id": "m50",
+   "lang": "fr",
+   "pair": null,
+   "text": "synthèse vocale et reconnaissance de la parole open source"
+  },
+  {
+   "id": "m51",
+   "lang": "en",
+   "pair": "p13",
+   "text": "define cloud infrastructure as code"
+  },
+  {
+   "id": "m52",
+   "lang": "fr",
+   "pair": "p13",
+   "text": "décrire son infrastructure cloud sous forme de code"
+  },
+  {
+   "id": "m53",
+   "lang": "en",
+   "pair": "p14",
+   "text": "library to build command line interfaces in Go"
+  },
+  {
+   "id": "m54",
+   "lang": "fr",
+   "pair": "p14",
+   "text": "bibliothèque pour créer des interfaces en ligne de commande en Go"
+  },
+  {
+   "id": "m55",
+   "lang": "en",
+   "pair": "p15",
+   "text": "self-hosted photo library with face recognition"
+  },
+  {
+   "id": "m56",
+   "lang": "fr",
+   "pair": "p15",
+   "text": "galerie photo auto-hébergée avec reconnaissance faciale"
+  },
+  {
+   "id": "m57",
+   "lang": "en",
+   "pair": "p16",
+   "text": "optical character recognition to extract text from images"
+  },
+  {
+   "id": "m58",
+   "lang": "fr",
+   "pair": "p16",
+   "text": "reconnaissance optique de caractères pour extraire le texte d'une image"
+  },
+  {
+   "id": "m59",
+   "lang": "en",
+   "pair": "p17",
+   "text": "tool to convert PDF documents to text or markdown"
+  },
+  {
+   "id": "m60",
+   "lang": "fr",
+   "pair": "p17",
+   "text": "outil pour convertir des documents PDF en texte ou en markdown"
+  },
+  {
+   "id": "m61",
+   "lang": "en",
+   "pair": "p18",
+   "text": "open source alternative to Notion for notes and wikis"
+  },
+  {
+   "id": "m62",
+   "lang": "fr",
+   "pair": "p18",
+   "text": "alternative open source à Notion pour les notes et les wikis"
+  },
+  {
+   "id": "m63",
+   "lang": "en",
+   "pair": "p19",
+   "text": "home automation platform to control smart devices"
+  },
+  {
+   "id": "m64",
+   "lang": "fr",
+   "pair": "p19",
+   "text": "plateforme domotique pour contrôler des objets connectés"
+  },
+  {
+   "id": "m65",
+   "lang": "en",
+   "pair": "p20",
+   "text": "dashboard to visualize and manage kubernetes clusters"
+  },
+  {
+   "id": "m66",
+   "lang": "fr",
+   "pair": "p20",
+   "text": "tableau de bord pour visualiser et gérer des clusters kubernetes"
+  },
+  {
+   "id": "m67",
+   "lang": "en",
+   "pair": "p21",
+   "text": "state management library for React applications"
+  },
+  {
+   "id": "m68",
+   "lang": "fr",
+   "pair": "p21",
+   "text": "bibliothèque de gestion d'état pour les applications React"
+  },
+  {
+   "id": "m69",
+   "lang": "en",
+   "pair": "p22",
+   "text": "ad blocker for the whole home network"
+  },
+  {
+   "id": "m70",
+   "lang": "fr",
+   "pair": "p22",
+   "text": "bloqueur de publicités pour tout le réseau de la maison"
+  },
+  {
+   "id": "m71",
+   "lang": "en",
+   "pair": "p23",
+   "text": "upscale or restore old photos with AI"
+  },
+  {
+   "id": "m72",
+   "lang": "fr",
+   "pair": "p23",
+   "text": "améliorer ou restaurer de vieilles photos avec l'IA"
+  },
+  {
+   "id": "m73",
+   "lang": "en",
+   "pair": "p24",
+   "text": "ORM for TypeScript and Node.js"
+  },
+  {
+   "id": "m74",
+   "lang": "fr",
+   "pair": "p24",
+   "text": "ORM pour TypeScript et Node.js"
+  },
+  {
+   "id": "m75",
+   "lang": "en",
+   "pair": "p25",
+   "text": "learn data structures and algorithms with code examples"
+  },
+  {
+   "id": "m76",
+   "lang": "fr",
+   "pair": "p25",
+   "text": "apprendre les structures de données et les algorithmes avec des exemples de code"
+  },
+  {
+   "id": "m77",
+   "lang": "en",
+   "pair": "p26",
+   "text": "file manager that runs in the terminal"
+  },
+  {
+   "id": "m78",
+   "lang": "fr",
+   "pair": "p26",
+   "text": "gestionnaire de fichiers dans le terminal"
+  },
+  {
+   "id": "m79",
+   "lang": "en",
+   "pair": "p27",
+   "text": "self-hosted music streaming server"
+  },
+  {
+   "id": "m80",
+   "lang": "fr",
+   "pair": "p27",
+   "text": "serveur de streaming musical auto-hébergé"
+  },
+  {
+   "id": "m81",
+   "lang": "en",
+   "pair": "p28",
+   "text": "load testing tool for HTTP APIs"
+  },
+  {
+   "id": "m82",
+   "lang": "fr",
+   "pair": "p28",
+   "text": "outil de test de charge pour des API HTTP"
+  },
+  {
+   "id": "m83",
+   "lang": "en",
+   "pair": "p29",
+   "text": "browser extension to manage many tabs"
+  },
+  {
+   "id": "m84",
+   "lang": "fr",
+   "pair": "p29",
+   "text": "extension de navigateur pour gérer beaucoup d'onglets"
+  },
+  {
+   "id": "m85",
+   "lang": "en",
+   "pair": "p30",
+   "text": "database schema migration tool"
+  },
+  {
+   "id": "m86",
+   "lang": "fr",
+   "pair": "p30",
+   "text": "outil de migration de schéma de base de données"
+  },
+  {
+   "id": "m87",
+   "lang": "en",
+   "pair": "p31",
+   "text": "framework to build desktop apps with web technologies"
+  },
+  {
+   "id": "m88",
+   "lang": "fr",
+   "pair": "p31",
+   "text": "framework pour créer des applications de bureau avec les technologies web"
+  },
+  {
+   "id": "m89",
+   "lang": "en",
+   "pair": "p32",
+   "text": "open source CRM"
+  },
+  {
+   "id": "m90",
+   "lang": "fr",
+   "pair": "p32",
+   "text": "CRM open source"
+  },
+  {
+   "id": "m91",
+   "lang": "en",
+   "pair": "p33",
+   "text": "answer questions over my own documents with an LLM"
+  },
+  {
+   "id": "m92",
+   "lang": "fr",
+   "pair": "p33",
+   "text": "répondre à des questions sur mes propres documents avec un LLM"
+  },
+  {
+   "id": "m93",
+   "lang": "en",
+   "pair": "p34",
+   "text": "detect leaked API keys and secrets in git repositories"
+  },
+  {
+   "id": "m94",
+   "lang": "fr",
+   "pair": "p34",
+   "text": "détecter les clés d'API et secrets divulgués dans des dépôts git"
+  },
+  {
+   "id": "m95",
+   "lang": "en",
+   "pair": "p35",
+   "text": "time series database for storing metrics"
+  },
+  {
+   "id": "m96",
+   "lang": "fr",
+   "pair": "p35",
+   "text": "base de données de séries temporelles pour stocker des métriques"
+  },
+  {
+   "id": "m97",
+   "lang": "en",
+   "pair": "p36",
+   "text": "e-commerce platform you can host yourself"
+  },
+  {
+   "id": "m98",
+   "lang": "fr",
+   "pair": "p36",
+   "text": "plateforme e-commerce que l'on peut héberger soi-même"
+  },
+  {
+   "id": "m99",
+   "lang": "en",
+   "pair": "p37",
+   "text": "library for sending emails from a web application"
+  },
+  {
+   "id": "m100",
+   "lang": "fr",
+   "pair": "p37",
+   "text": "bibliothèque pour envoyer des e-mails depuis une application web"
+  },
+  {
+   "id": "m101",
+   "lang": "en",
+   "pair": null,
+   "text": "curated list of resources for learning Rust"
+  },
+  {
+   "id": "m102",
+   "lang": "en",
+   "pair": null,
+   "text": "GraphQL server implementation for Node.js"
+  },
+  {
+   "id": "m103",
+   "lang": "en",
+   "pair": null,
+   "text": "record a terminal session and share it as a gif"
+  },
+  {
+   "id": "m104",
+   "lang": "en",
+   "pair": null,
+   "text": "WebAssembly runtime"
+  },
+  {
+   "id": "m105",
+   "lang": "en",
+   "pair": null,
+   "text": "end to end testing framework for web applications"
+  },
+  {
+   "id": "m106",
+   "lang": "en",
+   "pair": null,
+   "text": "validate JSON data against a schema in Python"
+  },
+  {
+   "id": "m107",
+   "lang": "en",
+   "pair": null,
+   "text": "distributed task queue for background jobs"
+  },
+  {
+   "id": "m108",
+   "lang": "en",
+   "pair": null,
+   "text": "open source design tool similar to Figma"
+  },
+  {
+   "id": "m109",
+   "lang": "en",
+   "pair": null,
+   "text": "markdown editor with live preview"
+  },
+  {
+   "id": "m110",
+   "lang": "en",
+   "pair": null,
+   "text": "build system for large monorepos"
+  },
+  {
+   "id": "m111",
+   "lang": "en",
+   "pair": null,
+   "text": "code formatter and linter for JavaScript"
+  },
+  {
+   "id": "m112",
+   "lang": "en",
+   "pair": null,
+   "text": "small operating system written from scratch for learning"
+  },
+  {
+   "id": "m113",
+   "lang": "en",
+   "pair": null,
+   "text": "implementation of the transformer architecture from scratch"
+  },
+  {
+   "id": "m114",
+   "lang": "en",
+   "pair": null,
+   "text": "API gateway for microservices"
+  },
+  {
+   "id": "m115",
+   "lang": "en",
+   "pair": null,
+   "text": "privacy friendly self-hosted alternative to Google Analytics"
+  },
+  {
+   "id": "m116",
+   "lang": "en",
+   "pair": null,
+   "text": "screenshot tool for Linux"
+  },
+  {
+   "id": "m117",
+   "lang": "en",
+   "pair": null,
+   "text": "cross-platform clipboard manager"
+  },
+  {
+   "id": "m118",
+   "lang": "en",
+   "pair": null,
+   "text": "library for plotting charts in Python"
+  },
+  {
+   "id": "m119",
+   "lang": "en",
+   "pair": null,
+   "text": "headless CMS"
+  },
+  {
+   "id": "m120",
+   "lang": "en",
+   "pair": null,
+   "text": "tool to manage multiple Node.js versions"
+  },
+  {
+   "id": "m121",
+   "lang": "en",
+   "pair": null,
+   "text": "object storage server compatible with Amazon S3"
+  },
+  {
+   "id": "m122",
+   "lang": "en",
+   "pair": null,
+   "text": "chess engine"
+  },
+  {
+   "id": "m123",
+   "lang": "en",
+   "pair": null,
+   "text": "feature flag management service"
+  },
+  {
+   "id": "m124",
+   "lang": "en",
+   "pair": null,
+   "text": "mock server for testing APIs"
+  },
+  {
+   "id": "m125",
+   "lang": "en",
+   "pair": null,
+   "text": "emulator for retro game consoles"
+  },
+  {
+   "id": "m126",
+   "lang": "fr",
+   "pair": null,
+   "text": "gestionnaire de mots de passe en ligne de commande"
+  },
+  {
+   "id": "m127",
+   "lang": "fr",
+   "pair": null,
+   "text": "cours de programmation en français pour débutants"
+  },
+  {
+   "id": "m128",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour sauvegarder automatiquement ses fichiers sur un serveur distant"
+  },
+  {
+   "id": "m129",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour synchroniser des fichiers entre plusieurs ordinateurs"
+  },
+  {
+   "id": "m130",
+   "lang": "fr",
+   "pair": null,
+   "text": "traduction automatique de texte avec un modèle open source"
+  },
+  {
+   "id": "m131",
+   "lang": "fr",
+   "pair": null,
+   "text": "framework web en PHP"
+  },
+  {
+   "id": "m132",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour surveiller la disponibilité d'un site web"
+  },
+  {
+   "id": "m133",
+   "lang": "fr",
+   "pair": null,
+   "text": "bibliothèque de composants d'interface pour Vue.js"
+  },
+  {
+   "id": "m134",
+   "lang": "fr",
+   "pair": null,
+   "text": "moteur de recherche plein texte rapide"
+  },
+  {
+   "id": "m135",
+   "lang": "fr",
+   "pair": null,
+   "text": "tableau kanban auto-hébergé pour la gestion de projet"
+  },
+  {
+   "id": "m136",
+   "lang": "fr",
+   "pair": null,
+   "text": "client de messagerie électronique open source"
+  },
+  {
+   "id": "m137",
+   "lang": "fr",
+   "pair": null,
+   "text": "serveur VPN facile à installer"
+  },
+  {
+   "id": "m138",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour analyser les logs de serveurs"
+  },
+  {
+   "id": "m139",
+   "lang": "fr",
+   "pair": null,
+   "text": "bibliothèque d'apprentissage par renforcement"
+  },
+  {
+   "id": "m140",
+   "lang": "fr",
+   "pair": null,
+   "text": "générer la documentation d'une API REST"
+  },
+  {
+   "id": "m141",
+   "lang": "fr",
+   "pair": null,
+   "text": "lecteur de flux RSS auto-hébergé"
+  },
+  {
+   "id": "m142",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour télécharger des vidéos depuis YouTube"
+  },
+  {
+   "id": "m143",
+   "lang": "fr",
+   "pair": null,
+   "text": "interface web pour gérer des conteneurs docker"
+  },
+  {
+   "id": "m144",
+   "lang": "fr",
+   "pair": null,
+   "text": "éditeur de code léger et extensible"
+  },
+  {
+   "id": "m145",
+   "lang": "fr",
+   "pair": null,
+   "text": "plateforme d'apprentissage en ligne open source"
+  },
+  {
+   "id": "m146",
+   "lang": "fr",
+   "pair": null,
+   "text": "système de fichiers distribué"
+  },
+  {
+   "id": "m147",
+   "lang": "fr",
+   "pair": null,
+   "text": "créer des diagrammes à partir de texte"
+  },
+  {
+   "id": "m148",
+   "lang": "fr",
+   "pair": null,
+   "text": "application de gestion de budget et des finances personnelles"
+  },
+  {
+   "id": "m149",
+   "lang": "fr",
+   "pair": null,
+   "text": "bot Discord en Python"
+  },
+  {
+   "id": "m150",
+   "lang": "fr",
+   "pair": null,
+   "text": "outil pour compresser et optimiser des images"
+  }
+ ]
+}
