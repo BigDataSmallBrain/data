@@ -1,0 +1,30 @@
+{
+  "id": "20261213T143349Z-retrain",
+  "type": "retrain",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-13T14:33:49.761387+00:00",
+  "version": 3,
+  "output": "weights",
+  "dataset": null,
+  "validation_set": null,
+  "models": [
+    {
+      "name": "Octen/Octen-Embedding-4B",
+      "default_tag": "octen4b",
+      "base_model_version": "octen-4b-dcfdcdaf",
+      "embedding_dim": 2560,
+      "mode": "inference",
+      "action": "load",
+      "run_tag": null,
+      "base_saved_model": null,
+      "overrides": {
+        "batch_size": {
+          "from": 256,
+          "to": 64
+        }
+      },
+      "training": null
+    }
+  ]
+}
