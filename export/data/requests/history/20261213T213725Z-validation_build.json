@@ -1,0 +1,20 @@
+{
+  "id": "20261213T213725Z-validation_build",
+  "type": "validation_build",
+  "status": "submitted",
+  "requested_by": "Aymeric",
+  "requested_at": "2026-12-13T21:37:25.691826+00:00",
+  "version": 1,
+  "week": "2026-W50",
+  "judges": [
+    "Qwen/Qwen2.5-7B-Instruct",
+    "mistralai/Mistral-7B-Instruct-v0.3",
+    "meta-llama/Llama-3.1-8B-Instruct",
+    "ibm-granite/granite-3.1-8b-instruct",
+    "tiiuae/Falcon3-7B-Instruct",
+    "microsoft/phi-4",
+    "google/gemma-2-9b-it",
+    "01-ai/Yi-1.5-9B-Chat-16K",
+    "Qwen/Qwen4-35B-A3B"
+  ]
+}
