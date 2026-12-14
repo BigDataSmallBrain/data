@@ -1,0 +1,26 @@
+{
+ "sheet_id": "3bb9a0c4b06a",
+ "set_id": "3bb9a0c4b06a",
+ "annotator": "annotateur-9",
+ "run_id": "2026-W50",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-12-14T08:35:37+00:00",
+ "judgments": [
+  {
+   "unit": "m109",
+   "repo": "joelbqz/writer-computer",
+   "label": "partial"
+  },
+  {
+   "unit": "m33",
+   "repo": "PaddlePaddle/VisualDL",
+   "label": "not_relevant"
+  },
+  {
+   "unit": "m33",
+   "repo": "yuankunzhang/charming",
+   "label": "partial"
+  }
+ ]
+}
