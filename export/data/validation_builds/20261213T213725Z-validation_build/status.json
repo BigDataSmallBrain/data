@@ -16,7 +16,7 @@
  "sheet_id": "a4b0a7bea4b2",
  "n_units": 113,
  "n_candidates": 8224,
- "updated_at": "2026-12-14T08:35:37+00:00",
+ "updated_at": "2026-12-15T21:06:20+00:00",
  "version": "llm-2026-W50-04ec0591",
  "n_queries": 150,
  "dropped_queries": 0,
@@ -170,7 +170,7 @@
   }
  },
  "arbitration": {
-  "state": "open",
+  "state": "replaced",
   "sheet_id": "3bb9a0c4b06a",
   "pairs": 537,
   "decided": 8,

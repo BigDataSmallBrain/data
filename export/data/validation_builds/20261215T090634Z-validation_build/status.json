@@ -1,1 +1,184 @@
-{"id": "20261215T090634Z-validation_build", "state": "lot_ready", "week": "2026-W49", "source": null, "judges": ["Qwen/Qwen2.5-7B-Instruct", "mistralai/Mistral-7B-Instruct-v0.3", "meta-llama/Llama-3.1-8B-Instruct", "ibm-granite/granite-3.1-8b-instruct", "tiiuae/Falcon3-7B-Instruct", "microsoft/phi-4", "google/gemma-2-9b-it", "01-ai/Yi-1.5-9B-Chat-16K", "Qwen/Qwen4-35B-A3B"], "sheet_id": "b70530bbc5da", "n_units": 113, "n_candidates": 8229, "updated_at": "2026-12-15T09:07:04+00:00"}
+{
+ "id": "20261215T090634Z-validation_build",
+ "state": "published",
+ "week": "2026-W49",
+ "source": null,
+ "judges": [
+  "llm:01-ai/Yi-1.5-9B-Chat-16K",
+  "llm:Qwen/Qwen2.5-7B-Instruct",
+  "llm:google/gemma-2-9b-it",
+  "llm:ibm-granite/granite-3.1-8b-instruct",
+  "llm:meta-llama/Llama-3.1-8B-Instruct",
+  "llm:microsoft/phi-4",
+  "llm:mistralai/Mistral-7B-Instruct-v0.3",
+  "llm:tiiuae/Falcon3-7B-Instruct"
+ ],
+ "sheet_id": "b70530bbc5da",
+ "n_units": 113,
+ "n_candidates": 8229,
+ "updated_at": "2026-12-15T21:06:20+00:00",
+ "version": "llm-2026-W49-e14a888c",
+ "n_queries": 150,
+ "dropped_queries": 0,
+ "missing_judges": [
+  "Qwen/Qwen4-35B-A3B"
+ ],
+ "n_relevant": 3412,
+ "n_partial": 497,
+ "disputed": 436,
+ "judged_pairs": 8229,
+ "agreement": {
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:Qwen/Qwen2.5-7B-Instruct": {
+   "n": 7626,
+   "agreement": 0.663,
+   "kappa": 0.372
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:google/gemma-2-9b-it": {
+   "n": 7627,
+   "agreement": 0.691,
+   "kappa": 0.482
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:ibm-granite/granite-3.1-8b-instruct": {
+   "n": 7627,
+   "agreement": 0.704,
+   "kappa": 0.462
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:meta-llama/Llama-3.1-8B-Instruct": {
+   "n": 7627,
+   "agreement": 0.738,
+   "kappa": 0.517
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:microsoft/phi-4": {
+   "n": 7626,
+   "agreement": 0.654,
+   "kappa": 0.418
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 7523,
+   "agreement": 0.651,
+   "kappa": 0.411
+  },
+  "llm:01-ai/Yi-1.5-9B-Chat-16K / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7010,
+   "agreement": 0.71,
+   "kappa": 0.441
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:google/gemma-2-9b-it": {
+   "n": 8228,
+   "agreement": 0.688,
+   "kappa": 0.443
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:ibm-granite/granite-3.1-8b-instruct": {
+   "n": 8228,
+   "agreement": 0.752,
+   "kappa": 0.493
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:meta-llama/Llama-3.1-8B-Instruct": {
+   "n": 8228,
+   "agreement": 0.67,
+   "kappa": 0.399
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:microsoft/phi-4": {
+   "n": 8227,
+   "agreement": 0.749,
+   "kappa": 0.51
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 8115,
+   "agreement": 0.579,
+   "kappa": 0.301
+  },
+  "llm:Qwen/Qwen2.5-7B-Instruct / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7549,
+   "agreement": 0.78,
+   "kappa": 0.501
+  },
+  "llm:google/gemma-2-9b-it / llm:ibm-granite/granite-3.1-8b-instruct": {
+   "n": 8229,
+   "agreement": 0.736,
+   "kappa": 0.549
+  },
+  "llm:google/gemma-2-9b-it / llm:meta-llama/Llama-3.1-8B-Instruct": {
+   "n": 8229,
+   "agreement": 0.73,
+   "kappa": 0.554
+  },
+  "llm:google/gemma-2-9b-it / llm:microsoft/phi-4": {
+   "n": 8228,
+   "agreement": 0.729,
+   "kappa": 0.549
+  },
+  "llm:google/gemma-2-9b-it / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 8116,
+   "agreement": 0.648,
+   "kappa": 0.444
+  },
+  "llm:google/gemma-2-9b-it / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7550,
+   "agreement": 0.7,
+   "kappa": 0.469
+  },
+  "llm:ibm-granite/granite-3.1-8b-instruct / llm:meta-llama/Llama-3.1-8B-Instruct": {
+   "n": 8229,
+   "agreement": 0.736,
+   "kappa": 0.53
+  },
+  "llm:ibm-granite/granite-3.1-8b-instruct / llm:microsoft/phi-4": {
+   "n": 8228,
+   "agreement": 0.74,
+   "kappa": 0.532
+  },
+  "llm:ibm-granite/granite-3.1-8b-instruct / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 8116,
+   "agreement": 0.627,
+   "kappa": 0.387
+  },
+  "llm:ibm-granite/granite-3.1-8b-instruct / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7550,
+   "agreement": 0.761,
+   "kappa": 0.517
+  },
+  "llm:meta-llama/Llama-3.1-8B-Instruct / llm:microsoft/phi-4": {
+   "n": 8228,
+   "agreement": 0.685,
+   "kappa": 0.474
+  },
+  "llm:meta-llama/Llama-3.1-8B-Instruct / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 8116,
+   "agreement": 0.673,
+   "kappa": 0.458
+  },
+  "llm:meta-llama/Llama-3.1-8B-Instruct / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7550,
+   "agreement": 0.716,
+   "kappa": 0.47
+  },
+  "llm:microsoft/phi-4 / llm:mistralai/Mistral-7B-Instruct-v0.3": {
+   "n": 8116,
+   "agreement": 0.586,
+   "kappa": 0.345
+  },
+  "llm:microsoft/phi-4 / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7549,
+   "agreement": 0.72,
+   "kappa": 0.469
+  },
+  "llm:mistralai/Mistral-7B-Instruct-v0.3 / llm:tiiuae/Falcon3-7B-Instruct": {
+   "n": 7453,
+   "agreement": 0.621,
+   "kappa": 0.361
+  }
+ },
+ "arbitration": {
+  "state": "open",
+  "sheet_id": "1679f984e946",
+  "pairs": 436,
+  "decided": 6,
+  "opened_at": "2026-12-15T21:06:20+00:00",
+  "annotators": [
+   "annotateur-7",
+   "annotateur-8",
+   "annotateur-3"
+  ]
+ }
+}

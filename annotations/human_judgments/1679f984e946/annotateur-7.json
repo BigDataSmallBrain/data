@@ -1,0 +1,21 @@
+{
+ "sheet_id": "1679f984e946",
+ "set_id": "1679f984e946",
+ "annotator": "annotateur-7",
+ "run_id": "2026-W49",
+ "queries_label": "manual-v2",
+ "queries_sha256": "7371b3a64db74a77153e6c1d8d303707a71fd78aa048182102ae0fc0a267b5b3",
+ "exported_at": "2026-12-15T21:06:20+00:00",
+ "judgments": [
+  {
+   "unit": "p07",
+   "repo": "mostafa-wahied/portracker",
+   "label": "relevant"
+  },
+  {
+   "unit": "p07",
+   "repo": "jesseduffield/lazydocker",
+   "label": "relevant"
+  }
+ ]
+}
