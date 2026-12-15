@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:08:06+00:00",
+  "updated_at": "2026-12-15T23:00:48+00:00",
   "judges": {
     "Qwen/Qwen2.5-7B-Instruct": {
       "label": "Qwen2.5-7B (Alibaba)",
@@ -31,10 +31,6 @@
     },
     "01-ai/Yi-1.5-9B-Chat-16K": {
       "label": "Yi-1.5-9B-Chat-16K",
-      "gpu": "rtx8000"
-    },
-    "Qwen/Qwen4-35B-A3B": {
-      "label": "qwen4",
       "gpu": "rtx8000"
     }
   }
